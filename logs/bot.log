@@ -279,3 +279,5 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 
 2025-09-25 13:59:25,549 [ERROR] TeleBot: Infinity polling: polling exited
 2025-09-25 13:59:25,553 [ERROR] TeleBot: Break infinity polling
+2025-10-09 14:17:42,247 [ERROR] TeleBot: Infinity polling: polling exited
+2025-10-09 14:17:42,249 [ERROR] TeleBot: Break infinity polling
